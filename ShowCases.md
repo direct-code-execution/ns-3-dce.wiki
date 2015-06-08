@@ -1,0 +1,1 @@
+* [DCE with Linux kernel use cases](http://yans.pl.sophia.inria.fr/trac/DCE) (examples of CoNEXT 13 paper)
