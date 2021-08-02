@@ -1,3 +1,4 @@
 Welcome to the ns-3-dce wiki!
 
-* [[Show cases|ShowCases]]
+* [[DCE with Linux kernel use cases (examples of CoNEXT 13 paper)|ShowCases]]
+* [[Release roadmap|Roadmap]]
