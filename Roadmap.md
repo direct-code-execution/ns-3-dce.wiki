@@ -1,6 +1,6 @@
 This page is for documenting the upcoming release plans for DCE.
 
-This page last edited August 2, 2021.
+This page last edited August 18, 2021.
 
 ## DCE 1.11 release
 
@@ -8,10 +8,10 @@ The DCE 1.11 release will be the last release for Ubuntu 16.04 (which is at "end
 
 The goal of DCE 1.11 is to make DCE work as before on Ubuntu 16.04 but aligned with the latest ns-3 release (ns-3.34).  The Linux kernel version will remain the same (net-next-nuse-4.4.0).  The following items must be completed:
 
-* Update documentation
-* Make bakeconf.xml updates
-* Fix LTE issues:  https://github.com/direct-code-execution/ns-3-dce/issues/122
-* Fix UMIP program included in test.py:  https://github.com/direct-code-execution/ns-3-dce-umip/issues/2
+* <s>Update documentation</s>
+* Make bakeconf.xml updates:  staged in https://gitlab.com/tomhenderson/bake/-/tree/dce-1.11
+* <s>Fix LTE issues:  https://github.com/direct-code-execution/ns-3-dce/issues/122</s>
+* <s>Fix UMIP program included in test.py:  https://github.com/direct-code-execution/ns-3-dce-umip/issues/2</s>
 
 ## DCE 1.12 release
 
