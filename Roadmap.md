@@ -8,7 +8,7 @@ The DCE 1.11 release, published Sept. 8, is the last release for Ubuntu 16.04 (w
 
 ## DCE 1.12 release
 
-The DCE 1.12 release will be the first release for Ubuntu 20.04, and will otherwise remain mostly the same as DCE 1.11.  Migration to Ubuntu 20.04 will require the use of a custom glibc.  We will support native build of a patched glibc, as well as providing a Docker image with prebuilt custom glibc.  Linux kernel version will remain the same (net-next-nuse-4.4.0).  ns-3 release will remain the same (ns-3.34).  The following must be completed:
+The DCE 1.12 release will be the first release for Ubuntu 20.04, and will otherwise remain mostly the same as DCE 1.11.  Migration to Ubuntu 20.04 will require the use of a custom glibc.  We will support native build of a patched glibc, as well as providing a Docker image with prebuilt custom glibc.  Linux kernel version will remain the same (net-next-nuse-4.4.0).  ns-3 release will be upgraded to ns-3.35.  The following must be completed:
 
 * API scanning patch (#129)
 * FRR patches (#132-#134)
